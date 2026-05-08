@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>טלי חן | פיזיותרפיסטית מומחית בשיקום וגריאטריה</title>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0e4f66;
+            --secondary: #2a9d8f;
+            --accent: #e9c46a;
+            --text: #264653;
+            --light: #f4f9f9;
+        }
+
+        body {
+            font-family: 'Assistant', sans-serif;
+            margin: 0;
+            color: var(--text);
+            background-color: #fff;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            padding: 10px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 90%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+
+        .logo-area h1 { font-size: 1.4rem; margin: 0; color: var(--primary); }
+        .logo-area span { font-size: 0.9rem; color: var(--secondary); display: block; }
+
+        nav a { margin: 0 15px; text-decoration: none; color: var(--text); font-weight: 600; }
+
+        /* Hero */
+        .hero {
+            padding: 150px 10% 80px;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-content { flex: 1; }
+        .hero-content h2 { font-size: 3rem; color: var(--primary); margin-bottom: 20px; line-height: 1.2; }
+        .hero-content p { font-size: 1.3rem; margin-bottom: 30px; }
+
+        .hero-image {
+            flex: 1;
+            height: 400px;
+            background: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80') center/cover;
+            border-radius: 50% 20% 50% 20%;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Services Grid */
+        .services { padding: 80px 10%; text-align: center; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+        .card {
+            background: var(--light);
+            padding: 35px;
+            border-radius: 20px;
+            transition: 0.3s;
+            border-bottom: 5px solid transparent;
+        }
+        .card:hover { transform: translateY(-10px); border-color: var(--secondary); background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .card i { font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px; }
+
+        /* Floating WhatsApp - הגדלה ותיקון */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 40px;
+            left: 40px;
+            background: #25d366;
+            color: white;
+            width: 80px; /* הוגדל מ-65 */
+            height: 80px; /* הוגדל מ-65 */
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px; /* הגדלת האייקון */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 2000;
+            text-decoration: none;
+            animation: pulse 2s infinite; /* אנימציה שתמשוך תשומת לב */
+            transition: transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background: #128c7e;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .cta-button {
+            background: var(--secondary);
+            color: white;
+            padding: 18px 35px;
+            border-radius: 35px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.3rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        footer { background: var(--primary); color: white; padding: 60px 10%; text-align: center; }
+
+        @media (max-width: 768px) {
+            .hero { flex-direction: column-reverse; padding-top: 100px; text-align: center; }
+            .hero-image { width: 250px; height: 250px; }
+            .whatsapp-float { width: 70px; height: 70px; font-size: 35px; bottom: 20px; left: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>טלי חן</h1>
+            <span>פיזיותרפיסטית מוסמכת B.P.T</span>
+        </div>
+        <nav>
+            <a href="#services">טיפולים</a>
+            <a href="tel:0527568086">052-7568086</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>שיקום מקצועי<br>מניסיון של 25 שנה</h2>
+            <p>מומחית בפיזיותרפיה גריאטרית, שיקום נוירולוגי וטיפול בסחרחורות. מעניקה טיפול אישי ומסור בבית המטופל במודיעין, חשמונאים והסביבה.</p>
+            <!-- כפתור וואטסאפ מרכזי מתוקן -->
+            <a href="https://api.whatsapp.com/send?phone=972527568086&text=שלום טלי, הגעתי מהאתר ואשמח להתייעץ איתך לגבי טיפול." class="cta-button" target="_blank">
+                <i class="fab fa-whatsapp"></i> לקביעת ייעוץ בוואטסאפ
+            </a>
+        </div>
+        <div class="hero-image"></div>
+    </section>
+
+    <section id="services" class="services">
+        <h2 style="font-size: 2.5rem; color: var(--primary);">תחומי התמחות</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-user-nurse"></i>
+                <h3>פיזיותרפיה גריאטרית</h3>
+                <p>שיפור תפקוד, כוח ושיווי משקל למניעת נפילות בגיל השלישי.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-brain"></i>
+                <h3>שיקום נוירולוגי</h3>
+                <p>טיפול ייעודי לאחר אירוע מוחי (CVA), פרקינסון ומחלות דמנטיות.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-home"></i>
+                <h3>ביקורי בית</h3>
+                <p>טיפול שיקומי מלא בסביבה הטבעית של המטופל במודיעין והסביבה.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- כפתור וואטסאפ צף ענק ומתוקן -->
+    <a href="https://api.whatsapp.com/send?phone=972527568086&text=שלום טלי, הגעתי מהאתר ואשמח להתייעץ איתך לגבי טיפול." class="whatsapp-float" target="_blank" title="שלחי הודעה לטלי">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <h2>טלי חן | פיזיותרפיה ושיקום</h2>
+        <p>זמינה עבורכם לכל שאלה או תיאום פגישה</p>
+        <p style="font-size: 1.8rem; margin: 20px 0; font-weight: bold;">
+            <i class="fas fa-phone"></i> 052-7568086
+        </p>
+        <p>tchen.physio@gmail.com</p>
+        <p style="margin-top: 30px; font-size: 0.8rem; opacity: 0.7;">© 2024 כל הזכויות שמורות לטלי חן</p>
+    </footer>
+
+</body>
+</html>
